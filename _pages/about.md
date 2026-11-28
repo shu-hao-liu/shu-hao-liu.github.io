@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About Me"
+description: "Shu-Hao Liu is a student researcher at John Burroughs School interested in artificial intelligence and interdisciplinary research."
 author_profile: true
 redirect_from:
   - /about/
