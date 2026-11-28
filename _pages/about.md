@@ -11,4 +11,4 @@ I'm a student researcher interested in AI. I'm fascinated by what AI can bring t
 
 My work spans AI alignment, computational social science, bio-inspired AI, and generative agent-based modeling.
 
-You can click on the Email button to email me. Do not hesitate to reach out for anything research related.
+You can click on the Email button or email me at [shuhao.research@proton.me](mailto:shuhao.research@proton.me). Do not hesitate to reach out for anything research related.
